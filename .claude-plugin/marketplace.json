@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "servagent",
+  "description": "ServAgent — AI Agent tool discovery, MCP server recommendations, one-click install",
+  "owner": {
+    "name": "ServAgent",
+    "email": "hello@servagent.ai"
+  },
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "servagent",
+      "source": "./plugins/servagent",
+      "description": "Recommend MCP servers, Claude Skills, and other agent tools from servagent.ai; install with one command.",
+      "version": "0.1.0",
+      "author": {
+        "name": "ServAgent",
+        "email": "hello@servagent.ai"
+      },
+      "homepage": "https://servagent.ai",
+      "repository": "https://github.com/servagent-ai/servagent-plugin",
+      "license": "MIT",
+      "keywords": ["mcp", "skill", "agent", "tool-discovery", "recommendation"],
+      "category": "agent-tooling"
+    }
+  ]
+}

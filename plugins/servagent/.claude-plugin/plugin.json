@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "servagent",
+  "displayName": "ServAgent",
+  "version": "0.1.0",
+  "description": "Discover, recommend, and install MCP servers, Claude Skills, and other agent tools from servagent.ai.",
+  "author": {
+    "name": "ServAgent",
+    "email": "hello@servagent.ai",
+    "url": "https://servagent.ai"
+  },
+  "homepage": "https://servagent.ai",
+  "repository": "https://github.com/servagent-ai/servagent-plugin",
+  "license": "MIT",
+  "keywords": ["mcp", "skill", "agent", "tool-discovery", "recommendation"]
+}
